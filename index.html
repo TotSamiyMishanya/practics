@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Форма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Форма</h1>
+        <form action="/api/users" method="POST">
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="text" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Пароль:</label>
+                <input type="password" name="password" required>
+            </div>
+            
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+</body>
+</html>
